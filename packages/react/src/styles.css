@@ -1,0 +1,207 @@
+.qa-questionnaire {
+  --qa-accent: #2857a4;
+  --qa-fg: #17243a;
+  --qa-surface: #fff;
+  --qa-border: #8d9bad;
+  --qa-radius: 0.4rem;
+  color: var(--qa-fg);
+  background: var(--qa-surface);
+  max-width: 46rem;
+  line-height: 1.5;
+}
+
+.qa-questionnaire *,
+.qa-questionnaire *::before,
+.qa-questionnaire *::after {
+  box-sizing: border-box;
+}
+
+.qa-header {
+  border-bottom: 1px solid var(--qa-border);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+}
+
+.qa-header h2 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.qa-header p {
+  margin: .5rem 0 0;
+}
+
+.qa-page-title {
+  font-size: 1.1rem;
+  margin: 0 0 1rem;
+}
+
+.qa-field,
+.qa-child {
+  display: grid;
+  gap: .5rem;
+}
+
+.qa-label,
+.qa-child>label {
+  font-weight: 650;
+}
+
+.qa-optional,
+.qa-help {
+  font-size: .9em;
+  font-weight: 400;
+}
+
+.qa-help {
+  margin: 0;
+}
+
+.qa-input {
+  width: 100%;
+  max-width: 36rem;
+  padding: .65rem .75rem;
+  border: 1px solid var(--qa-border);
+  border-radius: var(--qa-radius);
+  color: inherit;
+  background: var(--qa-surface);
+  font: inherit;
+}
+
+.qa-questionnaire input {
+  accent-color: var(--qa-accent);
+}
+
+.qa-options {
+  display: grid;
+  gap: .5rem;
+}
+
+.qa-option {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  padding: .7rem .8rem;
+  border: 1px solid var(--qa-border);
+  border-radius: var(--qa-radius);
+  cursor: pointer;
+}
+
+.qa-option input {
+  margin: .3em 0 0;
+  flex: none;
+}
+
+.qa-option small {
+  display: block;
+  font-size: .875em;
+}
+
+.qa-repeat {
+  display: grid;
+  gap: 1rem;
+}
+
+.qa-repeat-item {
+  display: grid;
+  gap: 1rem;
+  border: 1px solid var(--qa-border);
+  border-radius: var(--qa-radius);
+  padding: 1rem;
+  min-width: 0;
+}
+
+.qa-repeat-item legend {
+  font-weight: 650;
+  padding: 0 .25rem;
+}
+
+.qa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.qa-questionnaire button {
+  border: 1px solid var(--qa-accent);
+  border-radius: var(--qa-radius);
+  background: var(--qa-accent);
+  color: #fff;
+  padding: .65rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.qa-questionnaire button.qa-secondary {
+  color: var(--qa-accent);
+  background: var(--qa-surface);
+}
+
+.qa-questionnaire button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.qa-questionnaire :focus-visible {
+  outline: 3px solid var(--qa-accent);
+  outline-offset: 3px;
+}
+
+.qa-error,
+.qa-error-summary {
+  color: #a51d2d;
+}
+
+.qa-error-summary {
+  border: 1px solid currentColor;
+  border-radius: var(--qa-radius);
+  padding: .75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.qa-error-summary p {
+  margin: .25rem 0;
+}
+
+.qa-error-summary a {
+  color: inherit;
+}
+
+.qa-review,
+.qa-computed {
+  margin: 0;
+}
+
+.qa-review>div,
+.qa-computed>div {
+  border-bottom: 1px solid var(--qa-border);
+  padding: .75rem 0;
+}
+
+.qa-review dt,
+.qa-computed dt {
+  font-weight: 650;
+}
+
+.qa-review dd,
+.qa-computed dd {
+  margin: .25rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.qa-computed {
+  margin-top: 1.5rem;
+}
+
+.qa-feedback {
+  border-top: 1px solid var(--qa-border);
+  padding: .75rem 0;
+}
+
+.qa-feedback h4,
+.qa-feedback p {
+  margin: .3rem 0;
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "questionair"
+version = "0.1.0"
+description = "Branching questionnaires and a portable SQLite quiz bank"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+generator = ["ollama>=0.4,<1"]
+test = ["httpx>=0.27,<1"]
+
+[project.scripts]
+questionair = "questionair.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["questionair*", "backend*", "QuestionGenerator*"]

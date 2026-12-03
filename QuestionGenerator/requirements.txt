@@ -1,1 +1,1 @@
-# Core dependencies with specific versions
+ollama>=0.4.0
