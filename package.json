@@ -1,0 +1,23 @@
+{
+  "name": "questionair-workspace",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "packages/react"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "build": "npm run build -w @questionair/react && npm run build -w frontend",
+    "typecheck": "npm run build -w @questionair/react && npm run typecheck -w frontend",
+    "lint": "eslint frontend packages/react",
+    "test:e2e": "playwright test",
+    "contracts:generate": "node packages/react/generate-contracts.mjs",
+    "contracts:check": "node packages/react/generate-contracts.mjs --check"
+  },
+  "devDependencies": {
+    "@playwright/test": ">=1.51.0 <2",
+    "openapi-typescript": "^7.0.0"
+  }
+}

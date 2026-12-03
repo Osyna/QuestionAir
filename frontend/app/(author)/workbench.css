@@ -1,0 +1,127 @@
+.workbench {
+  color: #172f35;
+  min-height: 100vh;
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+.workbench-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+  padding: .85rem clamp(1rem, 3vw, 3rem);
+  border-bottom: 1px solid #aac2c0;
+}
+
+.workbench-bar>a {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -.04em;
+}
+
+.workbench-bar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1rem;
+}
+
+.workbench-bar nav a {
+  padding: .45rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.workbench-bar a[aria-current=page] {
+  border-color: #14685d;
+  color: #115c52;
+}
+
+.workbench-bar>button {
+  margin-left: auto;
+}
+
+.workbench :focus-visible {
+  outline: 3px solid #25897b;
+  outline-offset: 3px;
+}
+
+.workbench main {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.workbench .workbench-gate {
+  max-width: 34rem;
+  margin: clamp(2rem, 10vh, 6rem) auto;
+}
+
+.workbench h1 {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: 650;
+  letter-spacing: -.035em;
+}
+
+.workbench h2 {
+  font-size: 1.3rem;
+  font-weight: 650;
+}
+
+.workbench p {
+  line-height: 1.55;
+}
+
+.workbench-gate form {
+  display: grid;
+  gap: .7rem;
+  margin-top: 1.5rem;
+}
+
+.workbench-gate label {
+  font-weight: 600;
+}
+
+.workbench input:not([type=checkbox], [type=radio], [type=file]),
+.workbench select,
+.workbench textarea {
+  max-width: 100%;
+  border: 1px solid #91aaa7;
+  border-radius: 4px;
+  background: white;
+  padding: .45rem .6rem;
+  color: #172f35;
+}
+
+.workbench button {
+  border: 1px solid #a2b8b6;
+  border-radius: 4px;
+  padding: .4rem .8rem;
+}
+
+.workbench button:not(:disabled):hover {
+  border-color: #14685d;
+}
+
+.workbench button:disabled {
+  opacity: .55;
+}
+
+.workbench-gate button {
+  background: #125b54;
+  color: white;
+  padding: .65rem;
+}
+
+.workbench [role=alert] {
+  color: #922d2d;
+}
+
+@media (max-width:38rem) {
+  .workbench-bar {
+    gap: .45rem 1rem;
+  }
+
+  .workbench-bar nav {
+    order: 1;
+    width: 100%;
+  }
+}

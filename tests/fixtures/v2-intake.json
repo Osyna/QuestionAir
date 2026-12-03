@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "id": "intake",
+  "title": "Household intake",
+  "default_locale": "en",
+  "locales": {
+    "fr": {
+      "title": "Votre foyer",
+      "fields": {
+        "nickname": {
+          "prompt": "Votre surnom"
+        },
+        "age": {
+          "prompt": "Votre âge"
+        },
+        "sharing": {
+          "prompt": "Vivez-vous avec quelqu’un ?"
+        },
+        "household": {
+          "prompt": "Votre foyer"
+        },
+        "household.birthday": {
+          "prompt": "Date de naissance"
+        },
+        "members": {
+          "prompt": "Nombre de membres"
+        }
+      }
+    }
+  },
+  "fields": [
+    {
+      "id": "nickname",
+      "type": "text",
+      "prompt": "Nickname",
+      "required": false,
+      "default": "Guest"
+    },
+    {
+      "id": "age",
+      "type": "integer",
+      "prompt": "Age",
+      "constraints": {
+        "min": 18
+      }
+    },
+    {
+      "id": "sharing",
+      "type": "boolean",
+      "prompt": "Do you share your home?"
+    },
+    {
+      "id": "household",
+      "type": "repeat",
+      "prompt": "Household members",
+      "max_items": 2,
+      "visible_when": {
+        "field": "sharing",
+        "op": "eq",
+        "value": true
+      },
+      "fields": [
+        {
+          "id": "birthday",
+          "type": "date",
+          "prompt": "Date of birth"
+        }
+      ]
+    },
+    {
+      "id": "members",
+      "type": "calculated",
+      "prompt": "Member count",
+      "expression": {
+        "op": "count",
+        "fields": [
+          "household"
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "about",
+      "title": "About you",
+      "field_ids": [
+        "nickname",
+        "age"
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Your household",
+      "field_ids": [
+        "sharing",
+        "household",
+        "members"
+      ]
+    }
+  ]
+}
